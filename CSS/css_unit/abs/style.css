@@ -1,0 +1,34 @@
+#div1{
+    background-color:blue;
+    border: 2px solid greenyellow;
+    height: 100px;
+    width: 200px;
+}
+
+#div2{
+    background-color:brown;
+    border: 2px solid blueviolet;
+    height: 100pt;
+    width: 200pt;
+}
+
+#div3{
+    background-color:royalblue;
+    border: 2px solid lightsalmon;
+    height: 100px;
+    width: 200px;
+}
+
+#div4{
+    background-color:lightseagreen;
+    border: 2px solid lightcoral;
+    height: 10cm;
+    width: 20cm;
+}
+
+#div5{
+    background-color:tomato;
+    border: 2px solid darkcyan;
+    height: 2in;
+    width: 5in;
+}

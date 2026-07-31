@@ -1,0 +1,15 @@
+#div1{
+    border: 2px solid darkgreen;
+    width: 50vw;
+    height: 30vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+}
+.child{
+    background-color: cadetblue;
+    border: 2px solid brown;
+    width: 10vw;
+    height: 10vw;
+}

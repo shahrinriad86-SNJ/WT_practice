@@ -1,0 +1,30 @@
+#parent{
+    border: 2px solid darkred;
+    background-color: lightcoral;
+    width:500px;
+    height:500px;
+    position: relative;
+    top:50px;
+}
+#child{
+    border: 2px solid darkgreen;
+    background-color: lightseagreen;
+    width:300px;
+    height:300px;
+    position: absolute;
+    top:50px;
+}
+#outside_child{
+    background-color:burlywood;
+    position: absolute;
+    top: 40px;
+}
+a{
+    display: inline-block;
+    width: 100px;
+    border: 2px solid red;
+}
+#a2{
+    position: absolute;
+    top: 40px;
+}

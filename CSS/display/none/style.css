@@ -1,0 +1,20 @@
+#div1{
+    border: 2px solid darkred;
+    width 100px;
+    height: 200px;
+    background-color: blanchedalmond;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    padding-left: 30px;
+    padding-right: 30px;
+    margin: 30px;
+    margin-bottom: 100px;
+    display:  none;
+    
+}
+#div2{
+    border: 2px solid darkblue;
+    width: 100px;
+    height: 100px;
+    background-color: violet;
+}

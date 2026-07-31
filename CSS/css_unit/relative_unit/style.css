@@ -1,0 +1,24 @@
+#div1{
+    background-color:aqua;
+    border: darkgoldenrod;
+    height: 10%;
+    wedth: 20%;
+}
+
+#div1{
+    background-color:darkgreen;
+    border: 2px solid darkred;
+    height: 10vh;
+    wedth: 20vw;
+}
+
+#parent{
+    font-size: 50spx;
+}
+
+#child{
+    background-color: darkorange;
+    border:2px solid darkslateblue;
+    height: 20rem;
+    width: 30rem;
+}
